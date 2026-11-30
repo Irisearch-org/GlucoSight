@@ -101,7 +101,7 @@ A same-fold post-hoc `g0_hour_macros` ablation from that run (+2.28 / +2.49 mg/d
 ## Artifacts
 - Script: `forecasting/evaluate/gbdt_forecaster.py`.
 - Results (committed): `forecasting/gbdt_results/` (`summary.json`, `T60.json`, `T120.json`, `cleaning.json`); sensitivity: `forecasting/gbdt_results/sensitivity_carb/` and `forecasting/gbdt_results/sensitivity_ppg/` (`T60.json`, `T120.json`).
-- Served models (untracked, in the main worktree, gitignored artifacts): `/Users/auliamnaufal/Downloads/glucosight/forecasting/models/gbdt_cgmacros_T60.txt` and `gbdt_cgmacros_T120.txt` (+ `.json` metadata; selected set `full`).
+- Served models (untracked, in the main worktree, gitignored artifacts): `forecasting/models/gbdt_cgmacros_T60.txt` and `gbdt_cgmacros_T120.txt` (+ `.json` metadata; selected set `full`).
 - Carb error pool (not committed, TKPI-derived): `/Users/auliamnaufal/Downloads/glucosight-cv-data/results/dish_id_carb_errors.csv`.
 - PPG residuals (not committed): `origin/wayfinder/ppg-served-model:rppg/models/reports/ppg_served_residuals.csv`.
 

@@ -41,7 +41,7 @@ from common import DATA, MANIFEST, load_manifest  # noqa: E402
 from vlm_run import ENV_FILE, cache_file  # noqa: E402
 
 MOBILENET_CKPT = Path(os.environ.get(
-    "MOBILENET_CKPT", "/Users/auliamnaufal/Downloads/glucosight/cv/models/mobilenetv2_food10.pt"))
+    "MOBILENET_CKPT", ROOT / "cv" / "models" / "mobilenetv2_food10.pt"))
 TABLE = DATA / "dish_table_35.csv"
 TEST_MANIFEST = DATA / "manifest_test.csv"
 THRESHOLDS = {"difflib": dish_table.MATCH_THRESHOLD, "embed": dish_table.EMBEDDING_MATCH_THRESHOLD}

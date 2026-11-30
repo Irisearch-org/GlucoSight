@@ -26,7 +26,7 @@ from common import CACHE_VLM, MANIFEST, load_manifest
 
 ENV_FILE = Path(os.environ.get(
     "GEMINI_ENV_FILE",
-    "/Users/auliamnaufal/Downloads/glucosight/cv/experiments/vlm_vs_mobilenet/GEMINI_API_KEY.env",
+    Path(__file__).resolve().parents[1] / "vlm_vs_mobilenet" / "GEMINI_API_KEY.env",
 ))
 BASE_URL = "https://generativelanguage.googleapis.com/v1beta/models/"
 MODEL = "gemini-3.5-flash-lite"
