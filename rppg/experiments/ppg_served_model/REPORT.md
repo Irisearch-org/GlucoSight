@@ -75,8 +75,8 @@ Served model fold detail (baseline → model MAE): fold 1 13.87→13.85 (win), f
 
 ## Artifacts
 
-- Served model (gitignored, main worktree): `/Users/auliamnaufal/Downloads/glucosight/rppg/models/weights/ppg_served_model.pt` (torch dict: ridge_handcrafted_nested refit on all 67 recordings / 23 subjects; round-trip raw-vs-cached max |diff| = 0.000000 mg/dL).
-- PaPaGei-S weights (gitignored, main worktree): `/Users/auliamnaufal/Downloads/glucosight/rppg/models/weights/papagei_s.pt`.
+- Served model (gitignored, main worktree): `rppg/models/weights/ppg_served_model.pt` (torch dict: ridge_handcrafted_nested refit on all 67 recordings / 23 subjects; round-trip raw-vs-cached max |diff| = 0.000000 mg/dL).
+- PaPaGei-S weights (gitignored, main worktree): `rppg/models/weights/papagei_s.pt`.
 - Out-of-fold residuals: `rppg/models/reports/ppg_served_residuals.csv`.
 - Results JSON: `rppg/experiments/ppg_served_model/ppg_served_model.json`.
 - Scripts: `rppg/experiments/ppg_served_model/{common,build_cache,candidates,evaluate,serve}.py`.

@@ -7,7 +7,7 @@ import csv
 import os
 from pathlib import Path
 
-DATA = Path(os.environ.get("DISH_TRIAL_DATA", "/Users/auliamnaufal/Downloads/glucosight-cv-data"))
+DATA = Path(os.environ.get("DISH_TRIAL_DATA", Path.home() / "Downloads" / "glucosight-cv-data"))
 WIB_ROOT = DATA / "wibisono"
 DEV_CSV = DATA / "wibisono_meta" / "dev.csv"
 MANIFEST = DATA / "manifest.csv"
